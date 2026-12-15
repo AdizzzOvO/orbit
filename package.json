@@ -1,0 +1,14 @@
+{
+  "name": "orbit-polyrhythm-sequencer",
+  "version": "1.0.0",
+  "description": "A polyrhythm sequencer built with HTML5 Canvas, Web Audio and vanilla JavaScript.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node tests/orbit.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
